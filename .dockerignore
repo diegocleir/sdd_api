@@ -1,0 +1,9 @@
+**/bin
+**/obj
+bin
+obj
+.specify
+.claude
+specs
+docs
+.git
